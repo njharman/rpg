@@ -18,7 +18,7 @@ mungetext = { git = "https://github.com/njharman/mungetext" }
 rpglib = { path = "rpglib", editable = true }
 
 [dependency-groups]
-dev = ["pre-commit>=4.6.2", "pytest>=9", "pytest-cov>=7.1.0", "ruff>=0.17"]
+dev = ["pre-commit>=4.6.2", "pytest>=9", "pytest-cov>=7.1.0", "ruff>=0.17.6"]
 
 [tool.pytest]
 testpaths = ["pcbackground", "rpglib", "tests"]
